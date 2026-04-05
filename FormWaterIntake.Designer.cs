@@ -32,8 +32,8 @@
             dailtyWaterGroupWrapper = new GroupBox();
             recommendationsGroupBox = new GroupBox();
             dailyWaterIntakeLabel = new Label();
-            textBox2 = new TextBox();
-            textBox1 = new TextBox();
+            outPutTextBox = new TextBox();
+            outPutTextBox2 = new TextBox();
             unitGroupBox = new GroupBox();
             imperialRadioBtn = new RadioButton();
             metricRadtioBtn = new RadioButton();
@@ -79,8 +79,8 @@
             // recommendationsGroupBox
             // 
             recommendationsGroupBox.Controls.Add(dailyWaterIntakeLabel);
-            recommendationsGroupBox.Controls.Add(textBox2);
-            recommendationsGroupBox.Controls.Add(textBox1);
+            recommendationsGroupBox.Controls.Add(outPutTextBox);
+            recommendationsGroupBox.Controls.Add(outPutTextBox2);
             recommendationsGroupBox.Location = new Point(24, 248);
             recommendationsGroupBox.Name = "recommendationsGroupBox";
             recommendationsGroupBox.Size = new Size(680, 100);
@@ -97,21 +97,21 @@
             dailyWaterIntakeLabel.TabIndex = 2;
             dailyWaterIntakeLabel.Text = "Daily water intake";
             // 
-            // textBox2
+            // outPutTextBox
             // 
-            textBox2.Location = new Point(153, 33);
-            textBox2.Name = "textBox2";
-            textBox2.ReadOnly = true;
-            textBox2.Size = new Size(242, 23);
-            textBox2.TabIndex = 1;
+            outPutTextBox.Location = new Point(153, 33);
+            outPutTextBox.Name = "outPutTextBox";
+            outPutTextBox.ReadOnly = true;
+            outPutTextBox.Size = new Size(242, 23);
+            outPutTextBox.TabIndex = 1;
             // 
-            // textBox1
+            // outPutTextBox2
             // 
-            textBox1.Location = new Point(411, 33);
-            textBox1.Name = "textBox1";
-            textBox1.ReadOnly = true;
-            textBox1.Size = new Size(242, 23);
-            textBox1.TabIndex = 0;
+            outPutTextBox2.Location = new Point(411, 33);
+            outPutTextBox2.Name = "outPutTextBox2";
+            outPutTextBox2.ReadOnly = true;
+            outPutTextBox2.Size = new Size(242, 23);
+            outPutTextBox2.TabIndex = 0;
             // 
             // unitGroupBox
             // 
@@ -150,7 +150,6 @@
             // calculateBtn
             // 
             calculateBtn.BackColor = SystemColors.HotTrack;
-            calculateBtn.Enabled = false;
             calculateBtn.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             calculateBtn.ForeColor = SystemColors.ControlLightLight;
             calculateBtn.Location = new Point(58, 186);
@@ -369,10 +368,10 @@
         private Button calculateBtn;
         private RadioButton imperialRadioBtn;
         private GroupBox recommendationsGroupBox;
-        private TextBox textBox1;
+        private TextBox outPutTextBox2;
         private ContextMenuStrip contextMenuStrip1;
         private Label dailyWaterIntakeLabel;
-        private TextBox textBox2;
+        private TextBox outPutTextBox;
         private TextBox weightTextBox;
         private TextBox heightTextBox;
         private TextBox nameTextBox;
